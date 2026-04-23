@@ -1,0 +1,9 @@
+export { DashboardPage } from "./dashboard";
+export { HistoryPage } from "./history";
+export { ReceiptPage } from "./receipt";
+export { SendPage } from "./send";
+export { SettingsPage } from "./settings";
+export { OnboardingPage } from "./onboarding";
+export { UsersPage } from "./users";
+export { WalletPage } from "./wallet";
+export { WithdrawPage } from "./withdraw";
